@@ -1,4 +1,4 @@
-import { urlToPosterPath } from "../utility/moviesutility";
+import { urlToPosterPath } from "../utility/moviesUtility";
 
 export default function MovieCard({movie, handleAddToWatchList, handleRemoveFromWatchList, isFav}) {
   const {title, poster_path} = movie;

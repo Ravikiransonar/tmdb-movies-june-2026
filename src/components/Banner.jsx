@@ -1,4 +1,4 @@
-import { urlToPosterPath } from "../utility/moviesutility";
+import { urlToPosterPath } from "../utility/moviesUtility";
 import { useContext } from "react";
 import MovieContext from "../context/MovieContext";
 
